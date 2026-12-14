@@ -1,0 +1,121 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "tf-smarthome desired-state document",
+  "description": "Rejects an empty or broken desired-state input before a plan runs.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "network_names",
+    "homeauto_firewall",
+    "firewall_groups"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "network_names": {
+      "type": "object",
+      "required": [
+        "lan_main",
+        "homeauto",
+        "management"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "lan_main": {
+          "type": "string",
+          "minLength": 1
+        },
+        "homeauto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "management": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "homeauto_firewall": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "lan_main_isolation_enabled",
+        "apple_hub_addresses",
+        "tplink_ports",
+        "homekit_camera_srtp_ports"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "lan_main_isolation_enabled": {
+          "type": "boolean"
+        },
+        "apple_hub_addresses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tplink_ports": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "homekit_camera_srtp_ports": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bambu_tcp_ports": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "firewall_groups": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^homeauto_policy_[a-z0-9_]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "name",
+          "type",
+          "members"
+        ],
+        "additionalProperties": true,
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "address-group",
+              "port-group",
+              "ipv6-address-group"
+            ]
+          },
+          "members": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
