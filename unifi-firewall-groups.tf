@@ -94,6 +94,7 @@ locals {
 
   homeauto_apple_hub_members = toset(local.deployment.homeauto_firewall.apple_hub_addresses)
   homeauto_tplink_ports      = toset(local.deployment.homeauto_firewall.tplink_ports)
+  homeauto_bambu_tcp_ports   = toset(try(local.deployment.homeauto_firewall.bambu_tcp_ports, []))
   homeauto_camera_srtp_ports = toset(local.deployment.homeauto_firewall.homekit_camera_srtp_ports)
 
   homeauto_firewall_groups = merge(
@@ -110,6 +111,13 @@ locals {
         name    = "homeauto_policy_tplink_ports"
         type    = "port-group"
         members = local.homeauto_tplink_ports
+      }
+    },
+    length(local.homeauto_bambu_tcp_ports) == 0 ? {} : {
+      homeauto_policy_bambu_tcp_ports = {
+        name    = "homeauto_policy_bambu_tcp_ports"
+        type    = "port-group"
+        members = local.homeauto_bambu_tcp_ports
       }
     },
     length(local.homeauto_camera_srtp_ports) == 0 ? {} : {
