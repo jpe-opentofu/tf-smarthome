@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "network_names": {
+    "lan_main": "EXAMPLE_NETWORK_LAN_MAIN",
+    "homeauto": "EXAMPLE_NETWORK_SMART_HOME",
+    "management": "EXAMPLE_NETWORK_MANAGEMENT"
+  },
+  "homeauto_firewall": {
+    "enabled": false,
+    "lan_main_isolation_enabled": false,
+    "apple_hub_addresses": ["EXAMPLE_ADDRESS_1"],
+    "tplink_ports": ["EXAMPLE_PORT_1"],
+    "homekit_camera_srtp_ports": ["EXAMPLE_PORT_2"]
+  },
+  "firewall_groups": {
+    "homeauto_policy_reverse_proxy": {
+      "name": "EXAMPLE_GROUP_REVERSE_PROXY",
+      "type": "address-group",
+      "members": ["EXAMPLE_ADDRESS_2"]
+    },
+    "homeauto_policy_automation": {
+      "name": "EXAMPLE_GROUP_AUTOMATION",
+      "type": "address-group",
+      "members": ["EXAMPLE_ADDRESS_3"]
+    },
+    "homeauto_policy_internal_dns": {
+      "name": "EXAMPLE_GROUP_INTERNAL_DNS",
+      "type": "address-group",
+      "members": ["EXAMPLE_ADDRESS_4"]
+    }
+  }
+}
