@@ -59,5 +59,9 @@ resource "unifi_firewall_policy" "homeauto_deny" {
     network_ids     = each.value.destination_network_ids
   }
 
+  lifecycle {
+    replace_triggered_by = [terraform_data.homeauto_allow_set]
+  }
+
   depends_on = [unifi_firewall_policy.homeauto_allow]
 }
