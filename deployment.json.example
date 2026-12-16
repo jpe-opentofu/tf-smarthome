@@ -10,6 +10,7 @@
     "lan_main_isolation_enabled": false,
     "apple_hub_addresses": ["EXAMPLE_ADDRESS_1"],
     "tplink_ports": ["EXAMPLE_PORT_1"],
+    "bambu_tcp_ports": ["8883", "990", "6000"],
     "homekit_camera_srtp_ports": ["EXAMPLE_PORT_2"]
   },
   "firewall_groups": {

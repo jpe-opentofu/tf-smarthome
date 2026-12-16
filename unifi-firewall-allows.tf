@@ -115,6 +115,16 @@ locals {
           destination_port_group_id   = local.homeauto_firewall_group_ids["homeauto_policy_tplink_ports"]
         }
       } : {},
+      contains(keys(local.homeauto_firewall_groups), "homeauto_policy_bambu_tcp_ports") ? {
+        homeauto_bambu = {
+          name                        = "Allow homeauto Bambu printer LAN ports to lan_main"
+          protocol                    = "tcp"
+          destination_zone_id         = local.homeauto_lan_main_zone_id
+          destination_matching_target = "NETWORK"
+          destination_network_ids     = [local.homeauto_network_ids.lan_main]
+          destination_port_group_id   = local.homeauto_firewall_group_ids["homeauto_policy_bambu_tcp_ports"]
+        }
+      } : {},
       contains(keys(local.homeauto_firewall_groups), "homeauto_policy_camera_srtp_ports") && contains(keys(local.homeauto_firewall_groups), "homeauto_policy_apple_hubs") ? {
         homeauto_camera_srtp = {
           name                        = "Allow homeauto camera SRTP to Apple hubs"
