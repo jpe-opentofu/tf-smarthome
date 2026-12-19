@@ -147,6 +147,17 @@ locals {
           destination_network_ids     = [local.homeauto_network_ids.homeauto]
           destination_port_group_id   = local.homeauto_firewall_group_ids["homeauto_policy_ha_tcp_ports"]
         }
+        reverse_proxy_bambuddy = {
+          name                        = "Allow reverse proxy to homeauto Bambuddy"
+          source_zone_id              = local.homeauto_internal_zone_id
+          source_matching_target      = "IP"
+          source_network_ids          = null
+          source_ip_group_id          = local.homeauto_firewall_group_ids["homeauto_policy_reverse_proxy"]
+          destination_zone_id         = local.homeauto_zone_id
+          destination_matching_target = "NETWORK"
+          destination_network_ids     = [local.homeauto_network_ids.homeauto]
+          destination_port_group_id   = local.homeauto_firewall_group_ids["homeauto_policy_bambuddy_tcp_ports"]
+        }
       } : {},
       contains(keys(local.homeauto_firewall_groups), "homeauto_policy_automation") ? {
         automation_ssh_homeauto = {
