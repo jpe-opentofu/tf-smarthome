@@ -70,6 +70,11 @@ locals {
       type    = "port-group"
       members = toset(["8123"])
     }
+    homeauto_policy_bambuddy_tcp_ports = {
+      name    = "homeauto_policy_bambuddy_tcp_ports"
+      type    = "port-group"
+      members = toset(["8000"])
+    }
     homeauto_policy_ssh_tcp_ports = {
       name    = "homeauto_policy_ssh_tcp_ports"
       type    = "port-group"
