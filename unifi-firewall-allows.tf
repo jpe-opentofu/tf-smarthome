@@ -112,17 +112,6 @@ locals {
           destination_port_group_id   = local.homeauto_firewall_group_ids["homeauto_policy_bambuddy_tcp_ports"]
         }
       } : {},
-      contains(keys(local.deployment.network_names), "admin") && contains(keys(local.homeauto_firewall_groups), "homeauto_policy_bambu_tcp_ports") ? {
-        admin_bambu = {
-          name                        = "Allow admin to homeauto Bambu printer LAN ports"
-          source_zone_id              = local.homeauto_admin_zone_id
-          source_network_ids          = [local.homeauto_network_ids.admin]
-          destination_zone_id         = local.homeauto_zone_id
-          destination_matching_target = "NETWORK"
-          destination_network_ids     = [local.homeauto_network_ids.homeauto]
-          destination_port_group_id   = local.homeauto_firewall_group_ids["homeauto_policy_bambu_tcp_ports"]
-        }
-      } : {},
       contains(keys(local.homeauto_firewall_groups), "homeauto_policy_apple_hubs") ? {
         homeauto_apple_tv = {
           name                        = "Allow homeauto Apple TV protocols to Apple hubs"
