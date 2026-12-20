@@ -5,7 +5,21 @@ provider "registry.opentofu.org/hashicorp/aws" {
   version     = "6.75.0"
   constraints = ">= 5.0.0"
   hashes = [
+    "h1:3vnQJnc9bdykPUQSp9bS2IlGVsFVwL0+d8Kl9Htcmdg=",
+    "h1:4z9ZSZzj98Bl55xN+wBo86dg43z+fExMbXw2ixe7E5U=",
     "h1:9UQY2qWsQYt+w6ksJguOHh1L5fHeJFzxLlLXhBWf0Jw=",
+    "h1:B5q32eG7euJa6fkOTBEdN6NMojw4Se2W/xZWeETmn1c=",
+    "h1:Cn9ZWAahGU0P7soz8WGVPjvDjl7vZ0ThollD5vpwHgE=",
+    "h1:Gx7bGLrEYfmoxqVg2+dTxMFCZ1WSppapeATyCCbQ6/Q=",
+    "h1:HY6vAJmLuuo52OMpCrSltBMYbAQQh/oveJAVVWd2PME=",
+    "h1:HYIPwEZ33A8G//EzDpKVi3EQrcolPERlxDi3ra5J+p4=",
+    "h1:II+FPJ27iqE8SQC5nV8i3XDz+GD/03kl1LyAePsFNLU=",
+    "h1:Lai+iWIDfAz7Utgx7Us1lkGp37vISCYbKB+V5GmNh8I=",
+    "h1:OT/r96m8SwF9BuNFL8dGA5r59JGfhXpDXxfFqttvnHA=",
+    "h1:SfpdAJVP1qALmDKnFJIYpnsnir7vX7ZvKQj5dAibQc8=",
+    "h1:YzLkvWVwgzinzP1JNQbtX53vrwAwPlE1sbkaqBDNJLI=",
+    "h1:crPVJwsyt9BJJqyw7UCgb9fO99GPEcue9EzQ+jkSaWY=",
+    "h1:hjVqWsdgFNQUW7oTaDvkot0ZixgyOcqP1By2GAJSNIM=",
     "zh:08a4f5e3b31c2b3392dfee21a9e873f29338f3d4adaaad24c143ef5eabd043aa",
     "zh:165a8e11567121976a305d34aad552e5ee0a1f971b74f005e0afd0492b0062be",
     "zh:21bd3f57c7c1ea9f05cd610aae5f3a67efd56e9199f89d47eb48ca1135f96a78",
@@ -28,7 +42,21 @@ provider "registry.opentofu.org/hashicorp/vault" {
   version     = "5.14.0"
   constraints = "~> 5.10"
   hashes = [
+    "h1:4hnj1ZR1DiKmQYxhR/afamsWYoji6BTP/tY5+Llzhcc=",
+    "h1:D5AIYUudTTQGabiKys9ukmFMiAWhLh73MRbZtteNkkk=",
+    "h1:DNWw4bKTZgp/YLjHhZOlzfu43p/43xNNK1UZbzELXc0=",
+    "h1:OPz1j5kRuW9j2PxzaVdb6YvDVNY1hKKjGXGKcOA20yc=",
+    "h1:P3VyoFnki7Lk9rDQxI9UdpjDTf9w773fr7cCrJjg8Ro=",
+    "h1:UYHBfPfPxpBYioknzgbZzIWsBmZBHtXwLaDVg+CtdbE=",
     "h1:XOBo0cqnEEtK5UXHJemsonH9nE9Dgr46uR9eLpVLky8=",
+    "h1:ZK3/LRopWCVJKWfn5UyUKDDUDmbSqO/hoi4cq9+pmLg=",
+    "h1:cUCTkclnNu/6JYGfdDU6SjUkMhQ3/L+EgzkBJNIE6mA=",
+    "h1:hLQfup43XRkLmV4dWVqbBiALU42CUkLtoYcDv8zNh68=",
+    "h1:jDIQ1a0z3ZRNT6a+F5qtRDIzM/rZ8DGAdZor0DM7d0c=",
+    "h1:jafH804Z4b3B8DteoS0fxmVywsfJDTpFtfpq2DADHfI=",
+    "h1:oVYKWr172r8BLa1Vgz/Tuu0/nAcLFnsB098ArJu3Qcw=",
+    "h1:u/IyQf3s1Wpg4iOHUBa2NJe9R7iaWzpZw/AVvjLOF5U=",
+    "h1:wQOzec2bIPu8lAAC9Uho2CBF8Ayey0qdWK4Bo9U2Y50=",
     "zh:1ae8403af6c94029820da0ebbe778a5332b218309e97ad63d29b4c179d06f4c0",
     "zh:2588be02748c86e4bdb58864b9e3c245e7de00899d01d14661c168bd4fd2fe16",
     "zh:2ff0caf8bc1c097bb48ccf9b5c2d71e395ba58ac7d7ed91de4b8ee56a07aa69d",
@@ -51,7 +79,19 @@ provider "registry.opentofu.org/ubiquiti-community/unifi" {
   version     = "0.70.1"
   constraints = "~> 0.65"
   hashes = [
+    "h1:2CJSfVsglb/VvJcuVMbGuW9YccDlhsnXGQICC0jBccI=",
+    "h1:4RECeIeuZH0LUG3MtqIoZrctfhAJ1jrLdif38qYtQRc=",
+    "h1:AUQgIys4TMWPmrf9CnvY8v/pPOFeUlogJO3ZAxxzLVc=",
+    "h1:FuyqOzK6jMn4DFGsMyQRI57mQE6EfqKNoIT0kiVY2os=",
+    "h1:LFHs9BpxdwCV0OeeTe/UwFNz7KOia066yvTDLaH+6sg=",
+    "h1:YH78hM+0Xk7ceOeTxk00/Kll+dPcgG7yLoQWn+8P8/Y=",
+    "h1:YvKnDpg41Y+LGVHSss5F5O4Z9/pzBo7aNG0lc+7tR/M=",
+    "h1:lpn5BOyxUNDLR2XrtmP/IUa2YBQQNu6aqonMY5QqP+A=",
+    "h1:qQY/9WXilazT4fLN7N/s/3pHUTpqXkZ80LtBt8QXuGo=",
+    "h1:rxKqfWdAvwQEV7tQQJOhqp+iB2hO+jjDmVsN5pkSix8=",
     "h1:xl2ilqVSOtJsiGmV35S++UbtNPHLrlVw3emhy9ovzVM=",
+    "h1:yrw/z5JV1UCRCtAQnITKv7RWc9tiUintoPmpvXUsPL8=",
+    "h1:zYqXalTt3qDL8hu33n7HTOTxBfw5JVYR45o/Kmj/YWY=",
     "zh:02440ea17d279c5783085b4c04e1ce16f46a35141f367e3d32d855796a59a8b8",
     "zh:035bc14fa1b182e0d11ef2f13498fdb31801659ce54b9da952346f7ec0aadaa6",
     "zh:0914f2d39799fd57b7b6502fedbe8bb41891cf3d8e2f1ec22c233751ed058044",
