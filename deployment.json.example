@@ -3,7 +3,8 @@
   "network_names": {
     "lan_main": "EXAMPLE_NETWORK_LAN_MAIN",
     "homeauto": "EXAMPLE_NETWORK_SMART_HOME",
-    "management": "EXAMPLE_NETWORK_MANAGEMENT"
+    "management": "EXAMPLE_NETWORK_MANAGEMENT",
+    "admin": "EXAMPLE_NETWORK_ADMIN"
   },
   "homeauto_firewall": {
     "enabled": false,

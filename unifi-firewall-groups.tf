@@ -135,11 +135,16 @@ locals {
     local.deployment.firewall_groups,
   )
 
-  homeauto_network_ids = {
-    lan_main   = data.unifi_network.homeauto["lan_main"].id
-    homeauto   = data.unifi_network.homeauto["homeauto"].id
-    management = data.unifi_network.homeauto["management"].id
-  }
+  homeauto_network_ids = merge(
+    {
+      lan_main   = data.unifi_network.homeauto["lan_main"].id
+      homeauto   = data.unifi_network.homeauto["homeauto"].id
+      management = data.unifi_network.homeauto["management"].id
+    },
+    contains(keys(local.deployment.network_names), "admin") ? {
+      admin = data.unifi_network.homeauto["admin"].id
+    } : {},
+  )
 
   homeauto_network_zone_names = {
     for network_key, network_id in local.homeauto_network_ids :
@@ -155,6 +160,9 @@ locals {
   homeauto_management_zone_id = data.unifi_firewall_zone.homeauto[
     local.homeauto_network_zone_names.management
   ].id
+  homeauto_admin_zone_id = contains(keys(local.deployment.network_names), "admin") ? data.unifi_firewall_zone.homeauto[
+    local.homeauto_network_zone_names.admin
+  ].id : null
 
   homeauto_firewall_group_ids = {
     for key in keys(local.homeauto_firewall_groups) :

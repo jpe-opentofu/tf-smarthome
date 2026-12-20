@@ -35,6 +35,10 @@
         "management": {
           "type": "string",
           "minLength": 1
+        },
+        "admin": {
+          "type": "string",
+          "minLength": 1
         }
       }
     },
